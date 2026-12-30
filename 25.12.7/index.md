@@ -11,4 +11,5 @@ Choose a target.
 
 ## Targets
 
+- [mediatek](https://slava-shchipunov.github.io/awg-openwrt/25.12.7/mediatek/)
 - [rockchip](https://slava-shchipunov.github.io/awg-openwrt/25.12.7/rockchip/)
